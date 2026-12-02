@@ -1,0 +1,6 @@
+[paths]
+game_dir = 'D:\Games\Runner\Game'
+cache_dir = 'D:\Games\Runner\victory-cache'
+physical_pages_dir = 'D:\Games\Runner\victory-cache\physical-pages'
+data_dir = 'D:\Games\Runner\victory-data'
+test_titles = []
